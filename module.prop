@@ -1,0 +1,6 @@
+id=aod-port
+name=Samsung AOD Port
+version=1.0
+versionCode=1
+author=Raphael Solis
+description=Always on Display enabler for devices running on oneui 9
